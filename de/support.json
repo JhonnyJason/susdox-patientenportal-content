@@ -1,0 +1,80 @@
+{
+    "languageTag": "de",
+    "pageTitle": "SusDoX Support - Erklärungen und Zugang zum Support für das SusDox System",
+    "pageLocale": "de_DE",
+    "alternateLangs": [
+        {"lang":"de", "url":"https://bilder-befunde.at/de/support.html"},
+        {"lang":"en", "url":"https://bilder-befunde.at/en/support.html"}
+    ],
+    "xDefault": "https://bilder-befunde.at/de/support.html",
+    "pageURL": "https://bilder-befunde.at/de/support.html",
+    "pageRoot": "https://bilder-befunde.at/de/",
+    "pageDescription": "Probleme oder Unklarheiten zum SusDoX System? Hier gibt es Details und Zugang zum Support.",
+    "pageImageURL": "https://bilder-befunde.at/de/img/icon.png",
+    "pageType": "website",
+    "sharedContent": {
+        "contentSloganText": "Mit SusDoX WebView können Sie jederzeit Ihre Bilder und Befunde sicher online einsehen.",
+        "doctorSloganText": "Mit SusDoX WebView können Sie jederzeit Bilder und Befunde sicher online einsehen.",
+        "footerText": "SustSol GmbH - 8044 Graz, Mariatroster Strasse 378b/7",
+        "footerLinks": '<a href="https://www.sustsol.com/impressum/" target="_blank">Impressum</a> | <a href="https://www.sustsol.com/nutzungsbedingungen" target="_blank">Nutzungsbedingungen</a> | <a href="https://www.sustsol.com/datenschutz" target="_blank">Datenschutz</a> | <a href="https://sustsol.com/agb" target="_blank">AGB</a>  | <a href="support.html" target="_blank">Support</a> '
+    },
+    "content": {
+        "headerSubtitle": "Support",
+        "deTagLink": '<a disabled>DE</a>',
+        "enTagLink": '<a href="../en/support.html">EN</a>',
+
+        "doctorregistrationButtonText": "Hilfe & Support für Ärzte, Kliniken, usw.",
+        "patientregistrationButtonText": "Hilfe & Support für Patienten",
+
+
+        "doctorSupportTitle": "Support für Ärzte & Kliniken",
+        "doctorSupportSubText": "Telefonisch sind wir erreichbar unter <a href='tel:06608851001'>0660 8851001</a> oder <a href='tel:06608851000'>0660 8851000</a><br><span class='contact-times'>Kontaktzeiten: Mo.-Fr.: 08:00 bis 12:00 | Mo.-Do.: 13:00 bis 16:00</span>",
+        "doctorSupportFormHeadingText": "Anfragen, Zugangsdaten vergessen oder erstmals registrieren:",
+
+
+        "svnLoginNoPinTitleButtonText": "Ich habe den SusDoX Code nicht mehr?<br>-> Hier anfordern",
+        "codeLoginDateLabelText": "Geb.Datum",
+        "requestCodePhoneLabel": "Telefonnummer",
+        "svnLoginNoPinPhoneNumberHintText": "(z.B: 0664 12345678<br>od. 0049 172 12345678)",
+        "svnLoginRenewPinSubmitButtonText": "Code anfordern",
+
+        "svnLogin404ErrorText":"Mit den eingegebenen Daten ist keine Anmeldung möglich!<br>Bitte überprüfen Sie Ihre Eingaben oder versuchen Sie es später erneut!",
+        "svnLogin401ErrorText":"Mit den eingegebenen Daten ist keine Anmeldung möglich!<br>Bitte überprüfen Sie Ihre Eingaben oder versuchen Sie es später erneut!",
+        "pinRenewErrorText":"Mit den eingegebenen Daten ist kein SMS Versand möglich!<br>Bitte überprüfen Sie Ihre Eingaben oder versuchen Sie es später erneut!",
+        "requestCodeSuccessText": "Ein SMS mit dem Code wurde gerade an die eingegebene Nummer verschickt",
+
+
+        "patientSupportTitle": "Support für Patienten",
+        "patientSupportFurtherQuestionsText": "Sie haben weitere Fragen?",
+        "patientSupportSubText": "Wir sind bemüht einen bestmöglichen Service zu bieten.<br>Bitte beschreiben Sie uns deshalb möglichst genau Ihr Anliegen.<br><span class='contact-times'>Kontaktzeiten: Mo.-Fr.: 08:00 bis 12:00 | Mo.-Do.: 13:00 bis 16:00</span>",
+        "patientSupportFormHeadingText": "Fragen und Hilfe zu SUSDOX",
+
+        "registrationHeadingText": "Hier Registrieren",
+        "registrationTitleLabelText": "Titel:",
+        "registrationFirstnameLabelText": "Vorname*:",
+        "registrationLastnameLabelText": "Nachname*:",
+        "registrationProfessionLabelText": "Facharzt für:",
+        "registrationContractLabelText": "Vertragspartnernummer:",
+        "registrationAddressLabelText": "Adresse*:",
+        "registrationPLZLabelText": "PLZ Ort*:",
+        "registrationCauseLabelText": "Ihr Anliegen*:",
+        "registrationBirthdayLabelText": "Geburtsdatum*:",
+        "registrationEmailLabelText": "E-Mail*:",
+        "registrationContactEmailLabelText": "Ich bitte um eine Antwort per E-Mail!",
+        "registrationMobilePhoneLabelText": "Handynummer:",
+        "registrationContactSMSLabelText":"Ich bitte um meine Zugangsdaten per SMS!",
+        "registrationPhoneLabelText": "Telefon:",
+        "registrationContactPhoneLabelText": "Ich bitte um einen Rückruf!",
+        "registrationOrganizationLabelText": "Wer (Radiologe/Institut)<br> hat Sie untersucht?*",
+        "registrationMessageLabelText": "Was genau ist Ihre Frage?",
+        "registrationSubmitButtonText": "Anfordern",
+        "supportSubmitButtonText": "Absenden",
+
+
+        "patientsupportSuccessMessage":"Vielen Dank für Ihre Nachricht.<br>Wir werden diese schnellstmöglich bearbeiten und melden uns bei Ihnen!",
+        "doctorsupportSuccessMessage":"Vielen Dank für Ihre Nachricht.<br>Wir werden diese schnellstmöglich bearbeiten und melden uns bei Ihnen!",
+
+        "supportAGBHintText": 'Mit Klick auf ABSENDEN akzeptiere ich die <a href="https://www.sustsol.com/nutzungsbedingungen" target="_blank">Nutzungsbedingungen</a> der SustSol GmbH!',
+        "agbHintText": 'Mit Klick auf ANFORDERN akzeptiere ich die <a href="https://www.sustsol.com/nutzungsbedingungen" target="_blank">Nutzungsbedingungen</a> der SustSol GmbH!'
+    }
+}
